@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>aisha — an assistant that remembers</title>
+<meta name="description" content="aisha is a small, local AI assistant with a real memory. Same brain across your terminal, Slack, WhatsApp, and Telegram.">
+<link rel="preconnect" href="https://github.com">
+<link rel="icon" href="assets/aisha.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <span class="brand">aisha</span>
+  <nav>
+    <a href="#memory">memory</a>
+    <a href="#channels">channels</a>
+    <a href="#install">install</a>
+    <a href="https://github.com/ikad95/aishav5" target="_blank" rel="noreferrer">github</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">presented by codexvault</p>
+    <h1>aisha<span class="period">.</span></h1>
+    <p class="tagline">An assistant with a real memory. Same brain across your terminal, Slack, WhatsApp, and Telegram.</p>
+    <p class="sub">She remembers what you said last week. She pushes back when you're wrong. Your data never leaves your machine.</p>
+    <div class="cta">
+      <a class="btn" href="#install">get started</a>
+      <a class="btn btn-ghost" href="https://github.com/ikad95/aishav5" target="_blank" rel="noreferrer">see the code</a>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <img src="assets/aisha.png" alt="aisha" width="500" height="374">
+    <figcaption>Our Chief Presence Officer, pictured above, has not returned our calls. We respect her process.</figcaption>
+  </figure>
+</section>
+
+<section class="pitch">
+  <p>
+    The loud end of the AI industry raises two hundred million dollars to forget what you told it last Thursday.
+    The quiet end ships repositories on weekends and remembers.
+  </p>
+  <p class="pitch-strong">This is the quiet end.</p>
+</section>
+
+<section id="memory" class="features">
+  <h2>What makes her different</h2>
+  <div class="grid">
+
+    <article>
+      <h3>Memory, not storage</h3>
+      <p>Every turn recorded verbatim. Every fact placed on a temporal knowledge graph with validity windows. She doesn't summarize before storing &mdash; that would be forgetting on a delay.</p>
+      <p class="note">SQLite canonical. ChromaDB derived. Full-text search &times; semantic search &times; SQL. Inspect anything.</p>
+    </article>
+
+    <article>
+      <h3>One brain, many doors</h3>
+      <p>Terminal, Slack, WhatsApp, Telegram. Same memory. A conversation you started on your laptop continues on your phone. The facts she learned in one channel are available in the next.</p>
+      <p class="note">New channel is one Python file. That is not a marketing claim; it is the file count.</p>
+    </article>
+
+    <article>
+      <h3>Yours, actually</h3>
+      <p>Nothing leaves your machine unless you send it somewhere. No telemetry. No "anonymized analytics". No cloud dependency for memory operations. The only outbound call is to the model, and you point it wherever you want.</p>
+      <p class="note">Local-first is not a section heading here. It is the architecture.</p>
+    </article>
+
+  </div>
+</section>
+
+<section id="channels" class="stack">
+  <h2>Channels she speaks</h2>
+  <dl>
+    <dt>Terminal</dt>
+    <dd><code>python -m aisha</code> &mdash; REPL. Stdin, stdout, no ceremony.</dd>
+    <dt>Slack</dt>
+    <dd>Socket Mode. Mention her, DM her, or let her listen passively. She'll join threads and keep context.</dd>
+    <dt>WhatsApp</dt>
+    <dd>Twilio webhook. Text, images, documents. She can send decks and memos back.</dd>
+    <dt>Telegram</dt>
+    <dd>Long-poll Bot API. One token to run, optional chat allowlist.</dd>
+  </dl>
+</section>
+
+<section id="install" class="install">
+  <h2>Install</h2>
+  <pre><code>git clone https://github.com/ikad95/aishav5.git aisha
+cd aisha
+make install
+export ANTHROPIC_API_KEY=sk-ant-...
+make repl</code></pre>
+  <p class="note">No proxy. No sidecar. No cloud. The first run creates a local SQLite database and applies migrations automatically. <a href="https://github.com/ikad95/aishav5/blob/master/README.md" target="_blank" rel="noreferrer">Full docs on GitHub</a>.</p>
+</section>
+
+<section class="manifesto">
+  <h2>A note on the cover model</h2>
+  <p>
+    The tech industry has learned that a famous face raises forty percent on a seed round.
+    We are aware of this and have done our part.
+  </p>
+  <p>
+    Our cover model did not consent, was not paid, and has almost certainly never heard of us.
+    This is traditional.
+  </p>
+  <p>
+    Under the face is a working assistant. Under the slogan is a schema. Under the schema is a few thousand lines of boring, readable code.
+    We built the boring part first. The face came afterward, as is the custom.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot-row">
+    <span>presented by <a href="#">codexvault</a></span>
+    <span>MIT license on the code</span>
+    <span><a href="https://github.com/ikad95/aisha_web" target="_blank" rel="noreferrer">source</a></span>
+  </div>
+  <p class="foot-fine">
+    Portrait above is a derivative illustration of a public figure. If you hold rights and would prefer it removed, file an issue and it will be, quickly.
+  </p>
+</footer>
+
+</body>
+</html>
